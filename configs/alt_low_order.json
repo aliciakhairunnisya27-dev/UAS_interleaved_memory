@@ -1,0 +1,11 @@
+{
+  "name": "Alt-LowOrder-8Bank",
+  "mapping_policy": "low_order",
+  "num_banks": 8,
+  "word_size_bytes": 4,
+  "address_bits": 32,
+  "high_order_shift": 12,
+  "bank_service_cycles": 8,
+  "bus_issue_cycles": 1,
+  "reorder_window": 1
+}

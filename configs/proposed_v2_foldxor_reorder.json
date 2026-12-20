@@ -1,0 +1,11 @@
+{
+  "name": "Proposed-v2-FoldXOR-Reorder",
+  "mapping_policy": "xor_4tap_multifold",
+  "num_banks": 8,
+  "word_size_bytes": 4,
+  "address_bits": 32,
+  "high_order_shift": 12,
+  "bank_service_cycles": 8,
+  "bus_issue_cycles": 1,
+  "reorder_window": 4
+}
